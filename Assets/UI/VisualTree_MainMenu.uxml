@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="Container" style="flex-grow: 1;">
+        <ui:VisualElement name="Overlay" style="background-color: rgba(0, 0, 0, 0.616); width: 100%; height: 100%; position: absolute;"/>
+        <ui:VisualElement name="Content" style="flex-grow: 0; align-self: center; width: 66.67%; height: 100%; justify-content: center;">
+            <ui:Label text="Press any button to start" name="StartButton" style="align-items: stretch; align-self: stretch; font-size: 108px; -unity-text-align: upper-center; -unity-font-style: normal; color: rgb(226, 226, 226);"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

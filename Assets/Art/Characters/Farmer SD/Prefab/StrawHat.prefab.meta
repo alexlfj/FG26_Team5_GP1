@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: ad031c3401413084e904d04dbcc41a87
+timeCreated: 1505201713
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 100171
+  packageName: Farmer SD
+  packageVersion: 2.0
+  assetPath: Assets/Suriyun/Farmer SD/Prefab/StrawHat.prefab
+  uploadId: 625850

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f4291854bb1dda04a8fb5cc0c5f367f8
+timeCreated: 1505206021
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 100171
+  packageName: Farmer SD
+  packageVersion: 2.0
+  assetPath: Assets/Suriyun/Farmer SD/Prefab/M07_v3.prefab
+  uploadId: 625850
